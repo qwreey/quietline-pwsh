@@ -31,11 +31,11 @@ git 정보는 기다리지 않아요. 프롬프트를 먼저 그리고, git의 �
 받아서 PowerShell 프로필(`$PROFILE`)에 두 줄을 넣어요.
 
 ```powershell
-git clone https://github.com/qwreey/quietline-pwsh "$HOME\quietline-pwsh"
+git clone https://github.com/qwreey/quietline-pwsh "$HOME\.config\quietline-pwsh"
 ```
 
 ```powershell
-Import-Module "$HOME\quietline-pwsh\quietline.psm1"
+Import-Module "$HOME\.config\quietline-pwsh\quietline.psm1"
 Enable-Quietline
 ```
 
