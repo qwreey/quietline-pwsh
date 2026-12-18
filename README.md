@@ -116,3 +116,8 @@ Add-QuietlinePrompt clock
 | `quietline.psm1` | 프롬프트 함수, 직전 명령의 상태, 다시 그리기 | `fish_prompt.fish`, `_qtm_init.fish` |
 
 스크립트를 고친다면 ASCII로만 써 주세요. PowerShell 5.1은 BOM(파일 맨 앞의 인코딩 표시) 없는 스크립트를 시스템 코드 페이지로 읽어서, 한글이나 특수 문자가 섞이면 깨져요.
+
+
+## 라이선스는요?
+
+MIT예요. 전문은 [LICENSE](LICENSE)에 있어요.
